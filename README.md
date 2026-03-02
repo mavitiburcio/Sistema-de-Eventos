@@ -2,6 +2,12 @@
 
 Sistema web para gerenciamento de eventos, participantes e regras de check-in, desenvolvido com foco em organização, validação de regras e experiência do usuário.
 
+## 🌐 Deploy (Vercel)
+
+[![Deploy](https://img.shields.io/badge/Deploy-Vercel-black?logo=vercel&logoColor=white)](https://sistema-de-eventos-sable.vercel.app)
+
+➡️ **Link do sistema:** https://sistema-de-eventos-sable.vercel.app
+
 ## Pré-requisitos:
 
 Antes de começar, verifique se você possui as seguintes ferramentas instaladas em sua máquina:
